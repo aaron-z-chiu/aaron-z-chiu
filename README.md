@@ -15,7 +15,7 @@
 
 <!-- PROFILE-STATS:START -->
 <p>
-  <img src="./assets/github-stats-5ef00f2aea.svg" width="49%" />
+  <img src="./assets/github-stats-4dbdd6f916.svg" width="49%" />
   <img src="./assets/top-languages-d1d1df99a2.svg" width="49%" />
 </p>
 <!-- PROFILE-STATS:END -->
